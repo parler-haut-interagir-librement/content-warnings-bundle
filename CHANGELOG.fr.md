@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7f8ab2ea8c839fd997428a0b51843839377b9cd81b9ffeac2bc267562b12f7c0 -->
+<!-- phil-dev source-sha256=cfa570214f1a2622509cefe52bea67ba61b71f0429913300ce2494bf14c76521 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,14 @@ Tous les changements notables de `phil/content-warnings-bundle` sont consignés 
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.1-alpha - 2026-12-16
 
-La prochaine version est la 0.2.0-alpha.
+### Sécurité
+
+- Exige `symfony/form` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions
+  antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form` `CVE-2026-151734` et `CVE-2026-149616`.
+
+## 0.2.0-alpha - 2026-12-01
 
 ### Ajouté
 
