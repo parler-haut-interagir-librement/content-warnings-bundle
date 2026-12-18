@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=cfa570214f1a2622509cefe52bea67ba61b71f0429913300ce2494bf14c76521 -->
+<!-- phil-dev source-sha256=c652f7bc0655da3b3f776526f8b4898f3ed16e9325013e748798b39a6a1edccb -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `phil/content-warnings-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.2-alpha - 2026-12-18
+
+### Sécurité
+
+- Refuse `symfony/http-foundation` avant la 8.2.2 quand il est installé : le paquet s'en sert à l'exécution quand
+  l'application l'a, et les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions
+  antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/http-foundation` `CVE-2026-149603` (élevé),
+  `CVE-2026-149628` (élevé), `CVE-2026-151726` (élevé), `CVE-2026-149601`, `CVE-2026-149602`, `CVE-2026-149622`,
+  `CVE-2026-151222` et `CVE-2026-150267`.
 
 ## 0.2.1-alpha - 2026-12-16
 
