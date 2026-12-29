@@ -6,6 +6,12 @@ All notable changes to `phil/content-warnings-bundle` will be documented in this
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.4-alpha - 2026-12-29
+
+### Fixed
+
+- Preferences saved by a visitor without a session apply to the same response, not only to the next request.
+
 ## 0.2.3-alpha - 2026-12-22
 
 ### Security
